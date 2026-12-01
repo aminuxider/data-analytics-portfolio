@@ -1,0 +1,5 @@
+metric,count
+input rows,2050
+duplicate rows removed,50
+quarantined rows,150
+valid rows,1850

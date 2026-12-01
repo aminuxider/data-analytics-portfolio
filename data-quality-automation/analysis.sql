@@ -1,0 +1,1 @@
+SELECT COUNT(*) AS rows, COUNT(*)-COUNT(DISTINCT customer_id) AS duplicate_ids, SUM(CASE WHEN email IS NULL THEN 1 ELSE 0 END) AS missing_emails, SUM(CASE WHEN monthly_charge < 0 THEN 1 ELSE 0 END) AS invalid_charges FROM data;
