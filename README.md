@@ -2,7 +2,7 @@
 
 Mohamed El Amine Ider | Warsaw, Poland
 
-Three AI-assisted independent practice projects exploring telecommunications analytics and data quality using Python, SQL and synthetic datasets. These are not employer projects or actual company results.
+A portfolio of data analytics projects focused on telecommunications, customer behavior, revenue performance, and data quality using Python, SQL, and business intelligence techniques.
 
 ## Projects
 
